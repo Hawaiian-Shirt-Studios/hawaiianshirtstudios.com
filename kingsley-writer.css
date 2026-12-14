@@ -5,9 +5,9 @@
   font-display: optional;
 }
 @font-face {
-  font-family: Newsreader;
-  src: url("assets/fonts/newsreader.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: Lora;
+  src: url("assets/fonts/lora-italic.woff2") format("woff2");
+  font-weight: 400;
   font-style: italic;
   font-display: optional;
 }
@@ -101,21 +101,17 @@
   word-spacing: -.08em;
 }
 .writer-title em, .writer-name i {
-  font-family: Newsreader, Georgia, serif;
-  font-size: 1.2em;
-  font-weight: 300;
+  font-family: Lora, Georgia, serif;
+  font-size: 1.055em;
+  font-weight: 400;
   line-height: .8;
-  vertical-align: .008em;
+  vertical-align: baseline;
   color: var(--lavender);
-  letter-spacing: -.055em;
+  letter-spacing: -.052em;
 }
-.writer-name i { font-style: italic; font-weight: 315; color: #c5aaff; }
-.writer-hero h1 .writer-name i, .studio-products .writer-name i {
-  font-weight: 355;
-  letter-spacing: -.04em;
-}
+.writer-name i { font-style: italic; color: #c5aaff; }
 .studio-products .writer-name { font-weight: 450; }
-.studio-products .writer-name i { color: #624191; font-weight: 400; }
+.studio-products .writer-name i { color: #624191; }
 .writer-copy p:not(.writer-title), .writer-end p, .writer-panel p {
   color: #e0dfea;
   font-size: clamp(1.08rem, 1.5vw, 1.25rem);
