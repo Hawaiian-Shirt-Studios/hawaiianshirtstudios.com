@@ -6,3 +6,6 @@ DEPLOY.local.md
 
 # Local tooling
 .claude/
+
+# Local browser checks
+.cache/

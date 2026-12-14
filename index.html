@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="canonical" href="https://hawaiianshirtstudios.com/" />
   <title>Hawaiian Shirt Studios</title>
-  <meta name="description" content="Hawaiian Shirt Studios is a small independent studio making calm, colorful games. First up: Neon Landing, a game about drawing flight paths and landing planes." />
+  <meta name="description" content="A small independent studio making apps and games for Apple devices. Meet Kingsley Writer, our novel-writing app, and Neon Landing, our first game." />
 
   <!-- Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -17,18 +17,18 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Hawaiian Shirt Studios" />
   <meta property="og:title" content="Hawaiian Shirt Studios" />
-  <meta property="og:description" content="A small independent studio making calm, colorful games. First up: Neon Landing." />
+  <meta property="og:description" content="A small independent studio making apps and games for Apple devices. Meet Kingsley Writer, our novel-writing app, and Neon Landing, our first game." />
   <meta property="og:url" content="https://hawaiianshirtstudios.com/" />
-  <meta property="og:image" content="https://hawaiianshirtstudios.com/assets/og-studio.png" />
+  <meta property="og:image" content="https://hawaiianshirtstudios.com/assets/og-studio-apps.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:alt" content="Hawaiian Shirt Studios · calm, colorful games" />
+  <meta property="og:image:alt" content="Hawaiian Shirt Studios · Apps and games for Apple devices" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@HawaiianStudios" />
   <meta name="twitter:title" content="Hawaiian Shirt Studios" />
-  <meta name="twitter:description" content="A small independent studio making calm, colorful games. First up: Neon Landing." />
-  <meta name="twitter:image" content="https://hawaiianshirtstudios.com/assets/og-studio.png" />
+  <meta name="twitter:description" content="A small independent studio making apps and games for Apple devices. Meet Kingsley Writer, our novel-writing app, and Neon Landing, our first game." />
+  <meta name="twitter:image" content="https://hawaiianshirtstudios.com/assets/og-studio-apps.png" />
 
   <!-- Structured data: tells search engines this is a company, its logo, and its official profiles -->
   <script type="application/ld+json">
@@ -48,7 +48,7 @@
           "width": 512,
           "height": 512
         },
-        "description": "A small independent studio making calm, colorful games. First up: Neon Landing, a game about drawing flight paths and landing planes.",
+        "description": "A small independent studio making apps and games for Apple devices. Meet Kingsley Writer, our novel-writing app, and Neon Landing, our first game.",
         "sameAs": [
           "https://apps.apple.com/us/developer/hawaiian-shirt-studios-llc/id6802797040",
           "https://x.com/HawaiianStudios",
@@ -69,8 +69,14 @@
   }
   </script>
 
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="neon.css" />
+  <link rel="stylesheet" href="kingsley-writer.css" />
+  <noscript><style>
+    .home .reveal { opacity: 1; transform: none; filter: none; }
+    body.home .site-header { position: absolute; }
+  </style></noscript>
 
   <!-- Anonymous, cookie-free web analytics (TelemetryDeck), self-hosted -->
   <script src="assets/telemetrydeck.min.js" data-app-id="4B5CF27B-6DF2-4A83-ACFD-2FA0EE6E2CDA"></script>
@@ -85,6 +91,8 @@
       <span class="brand__name">Hawaiian&nbsp;Shirt&nbsp;Studios</span>
     </a>
     <nav class="site-nav">
+      <a class="products-link" href="#kingsley-writer">Apps</a>
+      <a href="/kingsley-writer">Kingsley Writer</a>
       <a href="#neon-landing">Neon Landing</a>
       <a href="#studio">Studio</a>
       <a href="#contact">Contact</a>
@@ -100,8 +108,17 @@
     <div class="hero__content">
       <img src="assets/logo.png" alt="Hawaiian Shirt Studios logo" class="hero__logo" width="150" height="150" />
       <h1 class="hero__title">Hawaiian Shirt Studios</h1>
-      <p class="hero__tagline">A small studio making calm, colorful games.<br />Made slow, a little playful, easy to come back to.</p>
-      <a href="#neon-landing" class="btn btn--primary" data-track-cta="MeetNeon">Meet Neon Landing</a>
+      <p class="hero__tagline">An independent studio making apps and games for Apple devices.</p>
+      <div class="studio-products">
+        <a href="#kingsley-writer" class="btn" data-track-cta="MeetKingsley">
+          <img src="assets/kingsley-writer/app.png" alt="" width="40" height="40" />
+          <span>Kingsley Writer<small>Write a novel</small></span>
+        </a>
+        <a href="#neon-landing" class="btn" data-track-cta="MeetNeon">
+          <img src="assets/neon-landing-icon-v2.webp" alt="" width="40" height="40" />
+          <span>Neon Landing<small>Play a game</small></span>
+        </a>
+      </div>
     </div>
 
     <!-- layered waves transitioning into the page -->
@@ -113,6 +130,20 @@
   </section>
 
   <main>
+    <section class="writer-banner writer-intro" id="kingsley-writer" aria-labelledby="writer-heading">
+      <img class="writer-landscape" alt="" loading="lazy" width="1774" height="887"
+           src="assets/kingsley-writer/paper-valley-1774.webp"
+           srcset="assets/kingsley-writer/paper-valley-800.webp 800w, assets/kingsley-writer/paper-valley-1774.webp 1774w" />
+      <div class="writer-wrap">
+        <div class="writer-copy reveal">
+          <img class="writer-icon" src="assets/kingsley-writer/app.png" alt="" width="94" height="94" />
+          <h2 id="writer-heading">Kingsley Writer</h2>
+          <p>Plan, write and revise your novel on Mac, iPad and iPhone. Keep your outline, characters and research right beside your draft.</p>
+          <a href="/kingsley-writer" class="btn writer-button" data-track-cta="ExploreKingsley">Explore Kingsley Writer</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ NEON LANDING (dark teaser -> dedicated page) ============ -->
     <section class="neon-section neon-teaser" id="neon-landing">
       <p class="eyebrow reveal">Our first game</p>
@@ -155,10 +186,10 @@
       <div class="studio__inner reveal">
         <h2>The studio</h2>
         <p>
-          Hawaiian Shirt Studios is a tiny independent shop. The name is just the
-          mood we work in: relaxed, colorful, not too buttoned&#8209;up. We make a small
-          number of games and try to make each one calm, tactile, and worth returning
-          to. No roadmaps we can&rsquo;t keep, no dark patterns, no rush.
+          We&rsquo;re a small independent team at Hawaiian Shirt Studios. We started
+          with Neon Landing, a game you can play for a few quiet minutes. With
+          Kingsley Writer, we wanted that same calm feeling to last through a
+          whole afternoon of writing.
         </p>
       </div>
     </section>

@@ -1,6 +1,9 @@
 # Hawaiian Shirt Studios
 
-A small independent studio making calm, beautiful games.
+An independent studio making apps and games for Apple devices.
+
+[**Kingsley Writer**](kingsley-writer.html) is our novel-writing app for Mac, iPad and iPhone.
+The studio page introduces the writing workspace through four views of the same fictional project.
 
 Our first game, **Neon Landing**, is a calm iOS game about drawing flight paths and
 landing planes. [Out now on the App Store](https://apps.apple.com/us/app/neon-landing/id6802797037).
@@ -8,3 +11,27 @@ landing planes. [Out now on the App Store](https://apps.apple.com/us/app/neon-la
 - Web: [hawaiianshirtstudios.com](https://hawaiianshirtstudios.com)
 - Email: contact@hawaiianshirtstudios.com
 - X: [@HawaiianStudios](https://x.com/HawaiianStudios)
+
+## Local review
+
+This static site needs no build step. Use Python 3 to preview the [homepage](http://127.0.0.1:4322/) and [Kingsley Writer](http://127.0.0.1:4322/kingsley-writer) with extensionless URLs.
+
+```sh
+python3 scripts/preview.py --writer 4321
+```
+
+Start the companion Kingsley Writer site separately on port 4321 for the full journey. The studio preview binds only to loopback, disables both analytics scripts, blocks remote connections and serves the studio’s public files. The optional `--writer` flag redirects product links in the HTML to the local companion site. Omit the flag to inspect production links. The source always uses https://kingsleywriter.com/. Use `--port` to change the studio port.
+
+With both previews running on their default ports, use the sibling website's installed Playwright package and its Chromium and WebKit browsers to run the local checks.
+
+```sh
+NODE_PATH=../kingsleywriter.com/node_modules node scripts/check.cjs
+```
+
+The checks cover homepage navigation, the four tour selections, linked destinations, 320 to 1440 px layouts, 200% text, keyboard control, emulated touch, Reduce Motion and no-script access. Physical devices and assistive technologies need separate review.
+
+## Kingsley Writer media and launch checks
+
+The product files in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Inter and Newsreader licenses accompany the fonts. The studio social card uses the studio’s own homepage art.
+
+Treat the product copy as launch copy for local review. Before publication, confirm supported devices and shipping features, replace preview imagery with approved release captures, review the studio’s privacy and terms coverage, and verify the production Kingsley Writer pages are live. The app page has no purchase or store links.
