@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="assets/logo.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="theme-color" content="#F4593B" />
+  <meta name="theme-color" content="#fff8eb" />
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
@@ -23,7 +23,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:alt" content="Hawaiian Shirt Studios · Apps and games for Apple devices" />
+  <meta property="og:image:alt" content="Hawaiian Shirt Studios · Apps and games for Mac, iPad and iPhone" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@HawaiianStudios" />
   <meta name="twitter:title" content="Hawaiian Shirt Studios" />
@@ -70,12 +70,14 @@
   </script>
 
   <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/oregano-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="neon.css" />
   <link rel="stylesheet" href="kingsley-writer.css" />
+  <script src="assets/kingsley-writer/scenes.js" defer></script>
+  <link rel="stylesheet" href="coast.css" />
   <noscript><style>
     .home .reveal { opacity: 1; transform: none; filter: none; }
-    body.home .site-header { position: absolute; }
   </style></noscript>
 
   <!-- Anonymous, cookie-free web analytics (TelemetryDeck), self-hosted -->
@@ -84,56 +86,50 @@
 </head>
 <body class="home">
 
-  <!-- ============ HEADER ============ -->
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Hawaiian Shirt Studios home">
-      <img src="assets/logo.png" alt="" class="brand__mark" width="40" height="40" />
-      <span class="brand__name">Hawaiian&nbsp;Shirt&nbsp;Studios</span>
+      <img src="assets/logo.png" alt="" class="brand__mark" width="68" height="68" />
+      <span class="brand__name">Hawaiian Shirt Studios</span>
     </a>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Studio">
       <a class="products-link" href="#kingsley-writer">Apps</a>
       <a href="/kingsley-writer">Kingsley Writer</a>
       <a href="#neon-landing">Neon Landing</a>
-      <a href="#studio">Studio</a>
+      <a href="#studio">The studio</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="hero__sky">
-      <div class="hero__sun" aria-hidden="true"></div>
-    </div>
-
+  <section class="coast" id="top" aria-labelledby="studio-title">
     <div class="hero__content">
-      <img src="assets/logo.png" alt="Hawaiian Shirt Studios logo" class="hero__logo" width="150" height="150" />
-      <h1 class="hero__title">Hawaiian Shirt Studios</h1>
-      <p class="hero__tagline">An independent studio making apps and games for Apple devices.</p>
+      <h1 id="studio-title">Space to write.<br /><em>Time to play.</em></h1>
+      <p>We’re Hawaiian Shirt Studios, an independent team making apps and games for Mac, iPad and iPhone.</p>
       <div class="studio-products">
-        <a href="#kingsley-writer" class="btn" data-track-cta="MeetKingsley">
-          <img src="assets/kingsley-writer/app.png" alt="" width="40" height="40" />
+        <a href="#kingsley-writer" data-track-cta="MeetKingsley">
+          <img src="assets/kingsley-writer/app.png" alt="" width="48" height="48" />
           <span>Kingsley Writer<small>Write a novel</small></span>
         </a>
-        <a href="#neon-landing" class="btn" data-track-cta="MeetNeon">
-          <img src="assets/neon-landing-icon-v2.webp" alt="" width="40" height="40" />
+        <a href="#neon-landing" data-track-cta="MeetNeon">
+          <img src="assets/neon-landing-icon-v2.webp" alt="" width="48" height="48" />
           <span>Neon Landing<small>Play a game</small></span>
         </a>
       </div>
     </div>
-
-    <!-- layered waves transitioning into the page -->
-    <svg class="hero__waves" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-      <path class="wave wave--1" d="M-1440,92 Q-1260,62 -1080,92 Q-900,122 -720,92 Q-540,62 -360,92 Q-180,122 0,92 Q180,62 360,92 Q540,122 720,92 Q900,62 1080,92 Q1260,122 1440,92 Q1620,62 1800,92 Q1980,122 2160,92 Q2340,62 2520,92 Q2700,122 2880,92 L2880,220 L-1440,220 Z"></path>
-      <path class="wave wave--2" d="M-1440,126 Q-1260,102 -1080,126 Q-900,150 -720,126 Q-540,102 -360,126 Q-180,150 0,126 Q180,102 360,126 Q540,150 720,126 Q900,102 1080,126 Q1260,150 1440,126 Q1620,102 1800,126 Q1980,150 2160,126 Q2340,102 2520,126 Q2700,150 2880,126 L2880,220 L-1440,220 Z"></path>
-      <path class="wave wave--3" d="M-1440,166 Q-1260,146 -1080,166 Q-900,186 -720,166 Q-540,146 -360,166 Q-180,186 0,166 Q180,146 360,166 Q540,186 720,166 Q900,146 1080,166 Q1260,186 1440,166 Q1620,146 1800,166 Q1980,186 2160,166 Q2340,146 2520,166 Q2700,186 2880,166 L2880,220 L-1440,220 Z"></path>
-    </svg>
+    <div class="bay" aria-hidden="true">
+      <img data-plane="-3" src="assets/coast/bay.svg" width="900" height="760" alt="" />
+      <img data-plane="2" src="assets/coast/tide.svg" width="900" height="760" alt="" />
+      <img data-plane="8" src="assets/coast/grove.svg" width="900" height="760" alt="" />
+      <img data-plane="13" src="assets/coast/flight.svg" width="900" height="760" alt="" />
+    </div>
   </section>
 
   <main>
     <section class="writer-banner writer-intro" id="kingsley-writer" aria-labelledby="writer-heading">
-      <img class="writer-landscape" alt="" loading="lazy" width="1774" height="887"
-           src="assets/kingsley-writer/paper-valley-1774.webp"
-           srcset="assets/kingsley-writer/paper-valley-800.webp 800w, assets/kingsley-writer/paper-valley-1774.webp 1774w" />
+      <div class="writer-landscape">
+        <img data-scene="paper-valley" alt="" loading="lazy" width="1774" height="887"
+             src="assets/kingsley-writer/paper-valley-1774.webp"
+             srcset="assets/kingsley-writer/paper-valley-800.webp 800w, assets/kingsley-writer/paper-valley-1774.webp 1774w" />
+      </div>
       <div class="writer-wrap">
         <div class="writer-copy reveal">
           <img class="writer-icon" src="assets/kingsley-writer/app.png" alt="" width="94" height="94" />
@@ -146,50 +142,51 @@
 
     <!-- ============ NEON LANDING (dark teaser -> dedicated page) ============ -->
     <section class="neon-section neon-teaser" id="neon-landing">
-      <p class="eyebrow reveal">Our first game</p>
+      <div class="game-copy">
+        <img src="assets/neon-landing-icon-v2.webp" class="neon-appicon reveal" alt="" width="94" height="94" />
 
-      <img src="assets/neon-landing-icon-v2.webp" class="neon-appicon reveal" alt="Neon Landing app icon" width="128" height="128" />
+        <h2 class="neon-title reveal" aria-label="Neon Landing">
+          <span class="neon-row" aria-hidden="true">
+            <span class="neon-letter" data-c="0" style="--i:0">N</span>
+            <span class="neon-letter" data-c="1" style="--i:1">E</span>
+            <span class="neon-letter" data-c="2" style="--i:2">O</span>
+            <span class="neon-letter" data-c="3" style="--i:3">N</span>
+          </span>
+          <span class="neon-row" aria-hidden="true">
+            <span class="neon-letter" data-c="4" style="--i:4">L</span>
+            <span class="neon-letter" data-c="5" style="--i:5">A</span>
+            <span class="neon-letter" data-c="6" style="--i:6">N</span>
+            <span class="neon-letter" data-c="0" style="--i:7">D</span>
+            <span class="neon-letter neon-letter--narrow" data-c="1" style="--i:8">I</span>
+            <span class="neon-letter" data-c="2" style="--i:9">N</span>
+            <span class="neon-letter" data-c="3" style="--i:10">G</span>
+          </span>
+        </h2>
 
-      <h2 class="neon-title reveal" aria-label="Neon Landing">
-        <span class="neon-row" aria-hidden="true">
-          <span class="neon-letter" data-c="0" style="--i:0">N</span>
-          <span class="neon-letter" data-c="1" style="--i:1">E</span>
-          <span class="neon-letter" data-c="2" style="--i:2">O</span>
-          <span class="neon-letter" data-c="3" style="--i:3">N</span>
-        </span>
-        <span class="neon-row" aria-hidden="true">
-          <span class="neon-letter" data-c="4" style="--i:4">L</span>
-          <span class="neon-letter" data-c="5" style="--i:5">A</span>
-          <span class="neon-letter" data-c="6" style="--i:6">N</span>
-          <span class="neon-letter" data-c="0" style="--i:7">D</span>
-          <span class="neon-letter neon-letter--narrow" data-c="1" style="--i:8">I</span>
-          <span class="neon-letter" data-c="2" style="--i:9">N</span>
-          <span class="neon-letter" data-c="3" style="--i:10">G</span>
-        </span>
-      </h2>
+        <p class="neon-teaser__lead reveal">
+          Draw a flight path with your finger. Guide each plane to its matching runway and keep the skies clear as traffic builds.
+        </p>
 
-      <p class="neon-teaser__lead reveal">
-        A calm, glowing iOS game about drawing flight paths and landing aircraft. Draw a path,
-        match each plane to its colored pad, and land it clean.
-      </p>
-
-      <div class="game__cta reveal" style="align-items: center;">
-        <a href="https://apps.apple.com/us/app/neon-landing/id6802797037?pt=129283084&mt=8" class="appstore-badge" target="_blank" rel="noopener" title="Download Neon Landing on the App Store">
-          <img src="assets/app-store-badge.svg" alt="Download on the App Store" />
-        </a>
-        <a href="/neon-landing" class="btn btn--ghost" data-track-cta="ExploreNeon">Explore Neon Landing</a>
+        <div class="game__cta reveal">
+          <a href="https://apps.apple.com/us/app/neon-landing/id6802797037?pt=129283084&mt=8" class="appstore-badge" target="_blank" rel="noopener" title="Download Neon Landing on the App Store">
+            <img src="assets/app-store-badge.svg" alt="Download on the App Store" />
+          </a>
+          <a href="/neon-landing" class="btn btn--ghost" data-track-cta="ExploreNeon">Explore Neon Landing</a>
+        </div>
+      </div>
+      <div class="game-art reveal">
+        <img src="assets/nl-shot-3-v2.webp" alt="Freeze time in Neon Landing" width="204" height="442" loading="lazy" />
+        <img src="assets/nl-shot-1-v2.webp" alt="Neon Landing on iPhone with a plane following a curved path to a runway" width="229" height="497" loading="lazy" />
       </div>
     </section>
 
-    <!-- ============ STUDIO ============ -->
     <section class="studio" id="studio">
       <div class="studio__inner reveal">
-        <h2>The studio</h2>
+        <h2>About the <em>studio.</em></h2>
         <p>
-          We&rsquo;re a small independent team at Hawaiian Shirt Studios. We started
-          with Neon Landing, a game you can play for a few quiet minutes. With
-          Kingsley Writer, we wanted that same calm feeling to last through a
-          whole afternoon of writing.
+          We started Hawaiian Shirt Studios with Neon Landing, a game for a few quiet minutes
+          between errands. With Kingsley Writer, we wanted that same calm feeling to last
+          through a whole afternoon of writing.
         </p>
       </div>
     </section>
@@ -197,7 +194,7 @@
 
   <!-- ============ CONTACT / FOOTER ============ -->
   <footer class="site-footer" id="contact">
-    <div class="site-footer__inner reveal">
+    <div class="site-footer__inner">
       <img src="assets/logo-white.png" alt="" class="site-footer__mark" width="56" height="56" />
       <h2 class="site-footer__title">Say <span class="aloha">aloha</span></h2>
       <p class="site-footer__links">
@@ -227,51 +224,6 @@
   <script>
     // keep the copyright year current without a build step
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Header brand: hidden while the hero fills the screen, fades in once the
-    // visitor scrolls past the hero (desktop + mobile).
-    (function () {
-      var header = document.querySelector('.site-header');
-      var hero = document.querySelector('.hero');
-      if (!header || !hero) return;
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (entries) {
-          header.classList.toggle('scrolled', !entries[0].isIntersecting);
-        }, { threshold: 0, rootMargin: '-72px 0px 0px 0px' });
-        io.observe(hero);
-      } else {
-        window.addEventListener('scroll', function () {
-          header.classList.toggle('scrolled', window.scrollY > window.innerHeight * 0.7);
-        }, { passive: true });
-      }
-    })();
-
-    // On load, the waves rush in fast, then ease down to their calm drift.
-    (function () {
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      var anims = [];
-      document.querySelectorAll('.wave').forEach(function (w) {
-        var a = w.getAnimations && w.getAnimations()[0];
-        if (a) anims.push(a);
-      });
-      if (!anims.length) return;
-
-      var START = 7;        // 7x speed at load
-      var DURATION = 2800;  // ms to ease back to normal (1x)
-      var t0 = null;
-      function easeOutCubic(x) { return 1 - Math.pow(1 - x, 3); }
-
-      anims.forEach(function (a) { a.playbackRate = START; });
-      function tick(now) {
-        if (t0 === null) t0 = now;
-        var p = Math.min((now - t0) / DURATION, 1);
-        var rate = START + (1 - START) * easeOutCubic(p);
-        anims.forEach(function (a) { a.playbackRate = rate; });
-        if (p < 1) requestAnimationFrame(tick);
-        else anims.forEach(function (a) { a.playbackRate = 1; });
-      }
-      requestAnimationFrame(tick);
-    })();
 
     // Reveal-on-scroll: elements rise, fade, and un-blur as they enter view.
     (function () {

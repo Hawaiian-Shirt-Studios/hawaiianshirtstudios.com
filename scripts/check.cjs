@@ -6,6 +6,37 @@ const base = 'http://127.0.0.1:4322'
 const writer = 'http://127.0.0.1:4321'
 const workspaces = { write: 'writing', plan: 'planning', research: 'research', revise: 'revisions' }
 
+async function checkCoast(page) {
+  const art = page.locator('.bay img')
+  await art.evaluateAll(images => Promise.all(images.map(img => img.decode())))
+  const controls = page.locator('.studio-products')
+  const before = await controls.boundingBox()
+  await page.mouse.move(80, 310)
+  await page.waitForFunction(() => document.querySelector('.bay img:last-child').getBoundingClientRect().x >
+    document.querySelector('.bay').getBoundingClientRect().x + 4)
+  await page.mouse.move(1180, 330)
+  await page.waitForFunction(() => document.querySelector('.bay img:last-child').getBoundingClientRect().x <
+    document.querySelector('.bay').getBoundingClientRect().x - 4)
+  assert.deepEqual(await controls.boundingBox(), before)
+  await page.emulateMedia({reducedMotion:'reduce'})
+  await page.waitForFunction(() => [...document.querySelectorAll('.bay img')].every(img =>
+    getComputedStyle(img).translate === 'none' && getComputedStyle(img).animationName === 'none'))
+  await page.emulateMedia({reducedMotion:'no-preference'})
+}
+
+async function checkLandscape(page, mobile) {
+  const scene = page.locator('.writer-landscape')
+  await scene.locator('img').evaluate(img => img.decode())
+  if (!mobile) {
+    await scene.locator('canvas').first().waitFor({state:'visible'})
+    await page.emulateMedia({reducedMotion:'reduce'})
+    await scene.locator('canvas').first().waitFor({state:'detached'})
+    await page.emulateMedia({reducedMotion:'no-preference'})
+  } else {
+    assert.equal(await scene.locator('canvas').count(), 0)
+  }
+}
+
 async function check(engine) {
   const browser = await engine.launch()
   try {
@@ -54,12 +85,22 @@ async function check(engine) {
       }
       await page.setViewportSize({width:mobile ? 390 : 1280, height:820})
       await page.goto(base + '/')
+      if (!mobile) await checkCoast(page)
+      await follow(page.locator('.studio-products a[href="#neon-landing"]'))
+      await page.waitForURL(base + '/#neon-landing')
+      const game = page.locator('.game__cta a[href="/neon-landing"]')
+      await game.scrollIntoViewIfNeeded()
+      await follow(game)
+      await page.waitForURL(base + '/neon-landing')
+      await page.goto(base + '/')
       await follow(page.locator('.studio-products a[href="#kingsley-writer"]'))
       await page.waitForURL(base + '/#kingsley-writer')
       const explore = page.locator('#kingsley-writer a')
       await page.waitForFunction(() => getComputedStyle(document.querySelector('.writer-copy')).opacity === '1')
+      await checkLandscape(page, mobile)
       await follow(explore)
       await page.waitForURL(base + '/kingsley-writer')
+      await checkLandscape(page, mobile)
       await follow(page.locator('a[href="#tour"]'))
       await page.waitForURL(base + '/kingsley-writer#tour')
       for (const [id, path] of Object.entries(workspaces)) {

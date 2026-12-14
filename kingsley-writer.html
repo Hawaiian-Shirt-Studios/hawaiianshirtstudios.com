@@ -46,6 +46,7 @@
   <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="kingsley-writer.css" />
+  <script src="assets/kingsley-writer/scenes.js" defer></script>
 </head>
 <body class="writer-page">
   <header class="site-header">
@@ -62,9 +63,11 @@
 
   <main>
     <section class="writer-banner writer-hero">
-      <img class="writer-landscape" alt="" fetchpriority="high" width="1774" height="887"
-           src="assets/kingsley-writer/beacon-1774.webp"
-           srcset="assets/kingsley-writer/beacon-800.webp 800w, assets/kingsley-writer/beacon-1774.webp 1774w" />
+      <div class="writer-landscape">
+        <img data-scene="beacon" alt="" fetchpriority="high" width="1774" height="887"
+             src="assets/kingsley-writer/beacon-1774.webp"
+             srcset="assets/kingsley-writer/beacon-800.webp 800w, assets/kingsley-writer/beacon-1774.webp 1774w" />
+      </div>
       <div class="writer-wrap">
         <div class="writer-copy">
           <h1><img src="assets/kingsley-writer/app.png" alt="" width="64" height="64" /> Kingsley Writer</h1>

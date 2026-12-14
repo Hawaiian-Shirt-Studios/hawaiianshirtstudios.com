@@ -28,10 +28,16 @@ With both previews running on their default ports, use the sibling website's ins
 NODE_PATH=../kingsleywriter.com/node_modules node scripts/check.cjs
 ```
 
-The checks cover homepage navigation, the four tour selections, linked destinations, 320 to 1440 px layouts, 200% text, keyboard control, emulated touch, Reduce Motion and no-script access. Physical devices and assistive technologies need separate review.
+The checks cover both product journeys, pointer movement, anchor and control stability, live changes to Reduce Motion, the four tour selections, linked destinations, 320 to 1440 px layouts, 200% text, keyboard control, emulated touch and no-script access. Physical devices and assistive technologies need separate review.
+
+## Studio artwork and motion
+
+The original transparent mark lives in the studio masthead. The hero is a separate illustration drawn as four SVG layers in `assets/coast/`. Each uses the same 900 × 760 viewBox. The bay, tide, grove and floatplane have independent movement, with constant drop shadows and a stationary text column. The studio social card is a 1200 × 630 crop of this composition. The Neon Landing section uses two of the existing App Store screenshots.
+
+Both pages share a local copy of `public/scenes.js` from the Kingsley Writer website, stored in `assets/kingsley-writer/scenes.js`. Refresh the copy when the source changes. `data-plane` controls the relative movement of separate illustrated layers. `data-scene` selects the cutout paths for the book or lighthouse. The original artwork stays visible with scripts off or Reduce Motion on. To review, move the pointer across each scene, scroll between sections and toggle Reduce Motion while the page is open.
 
 ## Kingsley Writer media and launch checks
 
-The product files in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Inter and Newsreader licenses accompany the fonts. The studio social card uses the studio’s own homepage art.
+The product images in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Inter and Newsreader licenses accompany the fonts.
 
 Treat the product copy as launch copy for local review. Before publication, confirm supported devices and shipping features, replace preview imagery with approved release captures, review the studio’s privacy and terms coverage, and verify the production Kingsley Writer pages are live. The app page has no purchase or store links.
