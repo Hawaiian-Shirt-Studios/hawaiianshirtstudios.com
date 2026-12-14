@@ -28,7 +28,7 @@ With both previews running on their default ports, use the sibling website's ins
 NODE_PATH=../kingsleywriter.com/node_modules node scripts/check.cjs
 ```
 
-The checks cover both product journeys, pointer movement, anchor and control stability, live changes to Reduce Motion, the four tour selections, linked destinations, 320 to 1440 px layouts, 200% text, keyboard control, emulated touch and no-script access. Physical devices and assistive technologies need separate review.
+The checks cover the two-tone Kingsley Writer name, both product journeys, pointer movement, anchor and control stability, live changes to Reduce Motion, the four tour selections, linked destinations, 320 to 1440 px layouts, 200% text, keyboard control, emulated touch and no-script access. Physical devices and assistive technologies need separate review.
 
 ## Studio artwork and motion
 
@@ -38,6 +38,6 @@ Both pages share a local copy of `public/scenes.js` from the Kingsley Writer web
 
 ## Kingsley Writer media and launch checks
 
-The product images in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Inter and Newsreader licenses accompany the fonts.
+The product images in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Inter and Newsreader licenses accompany the fonts. The studio product link, heading, hero and tour title use upright Inter for Kingsley and Newsreader italic for Writer with -0.08em word spacing. The light studio background uses a deeper violet for contrast. Navigation, buttons and prose keep plain text.
 
 Treat the product copy as launch copy for local review. Before publication, confirm supported devices and shipping features, replace preview imagery with approved release captures, review the studio’s privacy and terms coverage, and verify the production Kingsley Writer pages are live. The app page has no purchase or store links.

@@ -67,6 +67,14 @@ async function check(engine) {
       for (const route of ['/', '/kingsley-writer']) {
         await page.goto(base + route)
         assert.equal(await page.locator('h1').count(), 1)
+        const marks = await page.locator('.writer-name').evaluateAll(names => names.map(name => {
+          const writer = name.querySelector('i')
+          const normal = getComputedStyle(name)
+          const accent = getComputedStyle(writer)
+          return [name.firstChild.textContent.trim(), normal.fontStyle, writer.textContent.replace(/\.$/, ''),
+            accent.fontStyle, accent.fontFamily.includes('Newsreader'), normal.color !== accent.color]
+        }))
+        assert.deepEqual(marks, Array(2).fill(['Kingsley', 'normal', 'Writer', 'italic', true, true]))
         for (const width of [320, 390, 768, 881, 1440]) {
           await page.setViewportSize({ width, height: 820 })
           for (const size of ['100%', '200%']) {
