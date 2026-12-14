@@ -29,6 +29,12 @@ async function checkLandscape(page, mobile) {
   await scene.locator('img').evaluate(img => img.decode())
   if (!mobile) {
     await scene.locator('canvas').first().waitFor({state:'visible'})
+    assert.ok(await scene.evaluate(el => {
+      const source = el.querySelector('img')
+      const planes = [...el.querySelectorAll('.scene-layers canvas')]
+      return getComputedStyle(el).filter === 'none' && planes.length === 4 && planes.every(layer =>
+        getComputedStyle(layer).opacity === '1' && getComputedStyle(layer).scale === getComputedStyle(source).scale)
+    }))
     await page.emulateMedia({reducedMotion:'reduce'})
     await scene.locator('canvas').first().waitFor({state:'detached'})
     await page.emulateMedia({reducedMotion:'no-preference'})

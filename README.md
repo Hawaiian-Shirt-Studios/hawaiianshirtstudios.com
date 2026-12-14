@@ -34,7 +34,7 @@ The checks cover the two-tone Kingsley Writer name, both product journeys, point
 
 The original transparent mark lives in the studio masthead. The hero is a separate illustration drawn as four SVG layers in `assets/coast/`. Each uses the same 900 × 760 viewBox. The bay, tide, grove and floatplane have independent movement, with constant drop shadows and a stationary text column. The studio social card is a 1200 × 630 crop of this composition. The Neon Landing section uses two of the existing App Store screenshots.
 
-Both pages share a local copy of `public/scenes.js` from the Kingsley Writer website, stored in `assets/kingsley-writer/scenes.js`. Refresh the copy when the source changes. `data-plane` controls the relative movement of separate illustrated layers. `data-scene` selects the cutout paths for the book or lighthouse. The original artwork stays visible with scripts off or Reduce Motion on. To review, move the pointer across each scene, scroll between sections and toggle Reduce Motion while the page is open.
+Both pages share a local copy of `public/scenes.js` from the Kingsley Writer website, stored in `assets/kingsley-writer/scenes.js`. Refresh the copy and the matching scene styles in kingsley-writer.css when the source changes. Keep the still and canvas crop aligned. Only the still blurs, and the complete group of layers fades in before pointer movement begins. `data-plane` controls the relative movement of separate illustrated layers. `data-scene` selects the cutout paths for the book or lighthouse. The original artwork stays visible with scripts off or Reduce Motion on. To review, move the pointer across each scene, scroll between sections and toggle Reduce Motion while the page is open.
 
 ## Kingsley Writer media and launch checks
 
