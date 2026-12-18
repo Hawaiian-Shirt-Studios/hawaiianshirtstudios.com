@@ -41,3 +41,12 @@ Both pages share a local copy of `public/scenes.js` from the Kingsley Writer web
 The product images in `assets/kingsley-writer/` are copies of public web derivatives from the Kingsley Writer site at `1eee455`. The composed app icon and K are separate marks. The book and lighthouse are editorial illustrations. The four workspace views and responsive details use the synthetic *The Glass Sea* Mac design preview. See that project's `docs/MEDIA.md` for sources, capture details and replacement criteria. Lora Italic 400 comes from @fontsource/lora 5.3.1 (Latin WOFF2). The social card is refreshed from the Lora version of the product site. Inter and Lora licenses accompany the fonts. The studio product link, heading, hero and tour title use upright Inter for Kingsley and Lora italic for Writer with -0.08em word spacing. The light studio background uses a deeper violet for contrast. Navigation, buttons and prose keep plain text.
 
 Treat the product copy as launch copy for local review. Before publication, confirm supported devices and shipping features, replace preview imagery with approved release captures, review the studio’s privacy and terms coverage, and verify the production Kingsley Writer pages are live. The app page has no purchase or store links.
+
+## Font licenses
+
+The studio and product pages self-host six font families under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/). Keep these notices with the WOFF2 files when copying or deploying the site.
+
+- The Kingsley Writer wordmark uses [Inter](assets/fonts/inter-LICENSE.txt) and [Lora Italic](assets/fonts/lora-LICENSE.txt).
+- The studio and game pages use [Oregano](assets/fonts/oregano-LICENSE.txt), [Poppins](assets/fonts/poppins-LICENSE.txt), [JetBrains Mono](assets/fonts/jetbrains-mono-LICENSE.txt) and [Bitcount Grid Single](assets/fonts/bitcount-grid-single-LICENSE.txt).
+
+The four studio notices use the copyright statements embedded in the shipped font files and the matching [Google Fonts license text](https://github.com/google/fonts/tree/main/ofl). Bitcount Grid Single 1.0 credits 2024 in the bundled font. Preserve that notice when updating the family. Recheck the license and reserved names before modifying a font file.
